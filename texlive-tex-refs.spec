@@ -1,9 +1,9 @@
 Name:		texlive-tex-refs
 Version:	57349
-Release:	2
+Release:	3
 Summary:	References for TeX and Friends
 Group:		Publishing
-URL:		https://www.ctan.org/tex-archive/info/tex-references
+URL:		https://ctan.org/pkg/tex-references
 License:	OTHER-FREE
 Source0:	http://mirrors.ctan.org/systems/texlive/tlnet/archive/tex-refs.r%{version}.tar.xz
 Source1:	http://mirrors.ctan.org/systems/texlive/tlnet/archive/tex-refs.doc.r%{version}.tar.xz
